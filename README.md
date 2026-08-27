@@ -4,3 +4,4 @@
 - AI-assisted development
 ## Progress - August 20
 Progress on July 1
+## Project Progress
